@@ -1,0 +1,14 @@
+# JetBrains IntelliJ IDEA project files
+.idea/
+
+# Cache
+*__pycache__*
+
+# DS store
+*.DS_Store
+
+# Plotting
+plots/
+*plots*
+*.png
+*output*
